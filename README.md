@@ -1,8 +1,8 @@
 -git init
--git clone URL_DO_REPOSITORIO
+-git clone 
 -git add .
--git add nome_do_arquivo
--git commit -m "Mensagem do commit"
+-git add 
+-git commit -m ""
 -git push
--git push origin nome-da-branch
+-git push origin
 -git pull
